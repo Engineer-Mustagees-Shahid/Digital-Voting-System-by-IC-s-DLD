@@ -12,13 +12,6 @@ A Digital Logic Design (DLD) academic project developed at FAST-NUCES. The proje
 | Supervisor | Prof. Muneeb Sohail |
 | Section | SE-2B2 |
 
-## Team Members
-
-| Name | Registration Number |
-|---|---|
-| Muhammad Mustagees Shahid | 24P-3052 |
-| Hunain Zahid | 24P-3085 |
-| Mudassar Iqbal | 24P-3083 |
 
 ## Project Overview
 
